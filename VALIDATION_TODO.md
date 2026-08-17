@@ -3,9 +3,9 @@
 Informations à valider avant finalisation (voir spec §51).
 
 - [ ] TODO — LinkedIn URL (actuellement: https://www.linkedin.com/in/wilfried-songnia-6b94a1215/ — à confirmer)
-- [ ] TODO — Xschool exact technology stack
-- [ ] TODO — Xschool screenshots
-- [ ] TODO — Xschool live URL
+- [ ] TODO — School Vision exact technology stack
+- [ ] TODO — School Vision screenshots
+- [ ] TODO — School Vision live URL
 - [ ] TODO — Vanda Studio screenshots
 - [ ] TODO — Real metrics for projects (never invent)
 - [ ] TODO — Which WScale client projects can publicly expose code

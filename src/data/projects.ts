@@ -83,8 +83,8 @@ export const selectedWork: Project[] = [
     },
   },
   {
-    slug: 'xschool',
-    name: 'Xschool',
+    slug: 'school-vision',
+    name: 'School Vision',
     category: 'School Management Platform',
     shortDescription:
       'Centralizing students, enrollment, tuition, payments and administration.',

@@ -20,7 +20,7 @@ deployment and iteration. Open to remote opportunities (EMEA / Worldwide).
 
 ## Featured Work
 
-- **Xschool** — School Management Platform
+- **School Vision** — School Management Platform
 - **Vanda Studio** — SaaS Platform for Creative Professionals
 - **L.O by Befree** — B2B Marketplace
 - **Be-Free** — Full-Stack E-commerce Platform
